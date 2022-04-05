@@ -1,1 +1,2 @@
-Welcome to the skyformaip wiki!
+- [简介](https://github.com/skyformaip/skyformaip/wiki/%E5%AE%89%E8%A3%85)
+- [安装](https://github.com/skyformaip/skyformaip/wiki/简介)
