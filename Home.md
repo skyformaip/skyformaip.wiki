@@ -1,2 +1,13 @@
-- [简介](https://github.com/skyformaip/skyformaip/wiki/%E5%AE%89%E8%A3%85)
-- [安装](https://github.com/skyformaip/skyformaip/wiki/简介)
+- [简介](https://github.com/skyformaip/skyformaip/wiki/简介)
+- [安装](https://github.com/skyformaip/skyformaip/wiki/安装)
+- [安装登录节点和Web门户](https://github.com/skyformaip/skyformaip/wiki/安装登录节点和Web门户)
+- [升级](https://github.com/skyformaip/skyformaip/wiki/升级)
+- [配置](https://github.com/skyformaip/skyformaip/wiki/配置)
+- [资源管理](https://github.com/skyformaip/skyformaip/wiki/资源管理)
+- [作业定义和管理](https://github.com/skyformaip/skyformaip/wiki/作业定义和管理)
+- [MPI作业](https://github.com/skyformaip/skyformaip/wiki/MPI作业)
+- [Docker容器作业](https://github.com/skyformaip/skyformaip/wiki/Docker容器作业)
+- [Apptainer容器作业](https://github.com/skyformaip/skyformaip/wiki/Apptainer容器作业)
+- [故障处理](https://github.com/skyformaip/skyformaip/wiki/故障处理)
+
+
