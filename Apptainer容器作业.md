@@ -2,8 +2,8 @@ Apptainer是专为HPC设计的容器技术，它有管理简便，不像Docker�
 
 对于Enterprise Linux (RHEL、CentOS、Oracle Linux、Rocky Linux等），Apptainer安装包下载路径为：
 
-- [Apptainer 1.0 EL7](http://skyformaip.com/skyform/apptainer-1.0.0-1.el7.x86_64.rpm)
-- [Apptainer 1.0 EL8](http://skyformaip.com/skyform/apptainer-1.0.0-1.el8.x86_64.rpm)
+- [Apptainer 1.0 EL7](https://skyformaip.com/skyform/apptainer-1.0.0-1.el7.x86_64.rpm)
+- [Apptainer 1.0 EL8](https://skyformaip.com/skyform/apptainer-1.0.0-1.el8.x86_64.rpm)
 
 确保每台需要运行Apptainer作业的节点上都安装了以上的Apptainer软件包。
 
