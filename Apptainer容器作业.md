@@ -34,8 +34,13 @@ CB_SINGULARITY_IMAGE| -Si |指定Apptainer镜像文件绝对路径
 CB_SINGULARITY_OPTIONS| -So |指定apptainer run命令行可选参数
 APPTAINER_BIND| -Sb |指定容器中挂载主机上的目录(HOME不用挂载）
 
-例子：
+例子：递交OpenMPI Apptainer作业，共需128个核，每个节点32个核，交互式作业, 作业输出文件为: 作业号.out:
 ```
 source /opt/openmpi/openmpi.env
-csub -Si /opt/containers/centos7.sif -Sb /opt/openmpi -n 16 -I ompi-mpirun ./mympi_prog
+csub -Si /opt/containers/centos7.sif -Sb /opt/openmpi -n 128 -R map[perhost=32] -I -o %J.txt ompi-mpirun ./mympi_prog
 ```
+同样的方法也可用于Intel MPI、MPICH、MVAPICH，只需把ompi-mpirun改成impi-mpirun。
+
+在以上的例子中，AIP会用两个容器来运行作业，每个节点上一个apptainer容器，每个容器中运行32个MPI任务。
+
+与普通MPI作业类似，AIP对整个作业在所有节点上的进程都进行监控，在杀死作业是确保所有节点上属于这个作业的进程都杀掉。
