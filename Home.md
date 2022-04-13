@@ -7,6 +7,7 @@
 - [配置](https://github.com/skyformaip/skyformaip/wiki/配置)
 - [资源管理](https://github.com/skyformaip/skyformaip/wiki/资源管理)
 - [作业定义和管理](https://github.com/skyformaip/skyformaip/wiki/作业定义和管理)
+- [Web用户门户使用](https://github.com/skyformaip/skyformaip/wiki/Web用户门户使用)
 - [MPI作业](https://github.com/skyformaip/skyformaip/wiki/MPI作业)
 - [Docker容器作业](https://github.com/skyformaip/skyformaip/wiki/Docker容器作业)
 - [Apptainer容器作业](https://github.com/skyformaip/skyformaip/wiki/Apptainer容器作业)
