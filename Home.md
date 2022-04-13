@@ -10,6 +10,7 @@
 - [MPI作业](https://github.com/skyformaip/skyformaip/wiki/MPI作业)
 - [Docker容器作业](https://github.com/skyformaip/skyformaip/wiki/Docker容器作业)
 - [Apptainer容器作业](https://github.com/skyformaip/skyformaip/wiki/Apptainer容器作业)
+- [Web门户应用集成](https://github.com/skyformaip/skyformaip/wiki/Web门户应用集成)
 - [故障处理](https://github.com/skyformaip/skyformaip/wiki/故障处理)
 
 
