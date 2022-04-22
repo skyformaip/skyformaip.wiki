@@ -15,7 +15,8 @@ apptainer build centos7.sif docker:centos:7
 ```
 容器制作的方法请参考[Apptainer文档](https://apptainer.org/docs/user/main/build_a_container.html)。
 
-## 递交Apptainer简单作业：
+## 递交Apptainer简单作业
+
 ```
 csub -I apptainer run /opt/containers/centos7.sif id
 Job 4362 has been submitted to the default queue [medium].
@@ -24,7 +25,7 @@ Job 4362 has started on host linux7.
 uid=997(cadmin) gid=1006(grp_admin) groups=1006(grp_admin),1005(admin)
 ```
 
-##递交Apptainer MPI作业：
+## 递交Apptainer MPI作业
 
 AIP的MPI集成脚本impi-mpirun(支持Intel MPI、MPICH、MVAPICH）和ompi-mpirun（支持OpenMPI和IBM MPI）同时支持Apptainer容器作业。
 递交作业时有三个环境变量或csub参数可以使用：
